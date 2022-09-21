@@ -1,16 +1,16 @@
-# # **1. install packages**
+# **1. install packages**
 
 ![11](https://user-images.githubusercontent.com/112999056/191408621-b03804dd-7c66-4108-855a-cb97bc589c28.PNG)
 
-# ___2. load shape___
+# **2. load shape**
 
 ![load01](https://user-images.githubusercontent.com/112999056/191408726-3504653c-7210-49b5-aec2-43339fe4ba1d.PNG)
 
-3. summary
+**# 3. summary**
 
 ![summary01](https://user-images.githubusercontent.com/112999056/191408848-c885998e-37d9-4e01-b857-39e0e1d0d46b.PNG)
 
-4. plot
+**# 4. plot**
 
 ![plot01](https://user-images.githubusercontent.com/112999056/191408988-441f1862-a8e0-4f29-a846-5cb580b7c25c.PNG)
 ![plot03](https://user-images.githubusercontent.com/112999056/191409012-906ea55f-3378-410e-8981-c16754af7d0b.PNG)
